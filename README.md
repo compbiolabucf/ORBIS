@@ -7,6 +7,10 @@ sections, thick blocks or whole embryos), and samples all cells of a new specime
 A final reseating step swaps cells among the sampled positions, without moving them, so that each cell's neighbourhood matches its
 expression.
 
+**Paper:** Ehtesamul Azim, Muhtasim Noor Alif, Tae Hyun Hwang, Hao Zheng, Wei Zhang. *Generative 3D Spatial Reconstruction of
+Cellular Organization from Single-Cell Expression.* bioRxiv (2026). [doi:10.64898/2026.11.05.764656](https://doi.org/10.64898/2026.11.05.764656)
+([PDF](https://www.biorxiv.org/content/10.64898/2026.11.05.764656v2.full.pdf))
+
 ## Demo
 
 **Generation.** ORBIS generates a held-out Deep-STARmap block (198,675 cells) from gene expression alone: 50 sampling steps starting from noise, then reseating, next to the measured tissue. Colour = main cell class; depth is stretched for display, up to 4x.
@@ -17,8 +21,8 @@ expression.
 
 https://github.com/user-attachments/assets/32ee2d3d-6fc8-4145-9607-c91adb2dd38d
 
-This repository holds the code, the configurations and the evaluation used for every number in the paper *Generative 3D Spatial
-Reconstruction of Cellular Organization from Single-Cell Expression*.
+This repository holds the code, the configurations and the evaluation used for every number in the paper
+[*Generative 3D Spatial Reconstruction of Cellular Organization from Single-Cell Expression*](https://doi.org/10.64898/2026.11.05.764656).
 
 ## Contents
 
@@ -191,3 +195,16 @@ The MERFISH brains and their raw tables are the ones prepared for the brain expe
 
 `baselines/configs/<name>_<test>.sh` holds the settings of every run behind a number in the paper, including the dissociated-cell
 comparison.
+
+## Citation
+
+```bibtex
+@article{azim2026orbis,
+  title   = {Generative 3D Spatial Reconstruction of Cellular Organization from Single-Cell Expression},
+  author  = {Azim, Ehtesamul and Alif, Muhtasim Noor and Hwang, Tae Hyun and Zheng, Hao and Zhang, Wei},
+  journal = {bioRxiv},
+  year    = {2026},
+  doi     = {10.64898/2026.11.05.764656},
+  url     = {https://www.biorxiv.org/content/10.64898/2026.11.05.764656}
+}
+```

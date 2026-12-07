@@ -199,12 +199,16 @@ comparison.
 ## Citation
 
 ```bibtex
-@article{azim2026orbis,
-  title   = {Generative 3D Spatial Reconstruction of Cellular Organization from Single-Cell Expression},
-  author  = {Azim, Ehtesamul and Alif, Muhtasim Noor and Hwang, Tae Hyun and Zheng, Hao and Zhang, Wei},
-  journal = {bioRxiv},
-  year    = {2026},
-  doi     = {10.64898/2026.11.05.764656},
-  url     = {https://www.biorxiv.org/content/10.64898/2026.11.05.764656}
+@article {Azim2026.11.05.764656,
+	author = {Azim, Ehtesamul and Alif, Muhtasim Noor and Hwang, Tae Hyun and Zheng, Hao and Zhang, Wei},
+	title = {Generative 3D Spatial Reconstruction of Cellular Organization from Single-Cell Expression},
+	elocation-id = {2026.11.05.764656},
+	year = {2026},
+	doi = {10.64898/2026.11.05.764656},
+	publisher = {Cold Spring Harbor Laboratory},
+	URL = {https://www.biorxiv.org/content/early/2026/11/12/2026.11.05.764656},
+	eprint = {https://www.biorxiv.org/content/early/2026/11/12/2026.11.05.764656.full.pdf},
+	journal = {bioRxiv}
 }
+
 ```
